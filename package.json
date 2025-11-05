@@ -1,0 +1,21 @@
+{
+  "name": "new_startimg",
+  "version": "1.0.0",
+  "description": "Started new course of node js.",
+  "homepage": "https://github.com/Pd8348/node-js-training#readme",
+  "bugs": {
+    "url": "https://github.com/Pd8348/node-js-training/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pd8348/node-js-training.git"
+  },
+  "license": "ISC",
+  "author": "Dhruv Patel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
